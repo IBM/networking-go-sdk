@@ -12,6 +12,9 @@
     "@semantic-release/release-notes-generator": "^14.1.1",
     "semantic-release": "^25.0.9"
   },
+  "overrides": {
+    "@semantic-release/npm": "npm:@semantic-release/exec@^7.1.0"
+  },
   "scripts": {
     "semantic-release": "semantic-release"
   }
