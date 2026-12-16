@@ -1,3 +1,10 @@
+# [0.57.0](https://github.com/IBM/networking-go-sdk/compare/v0.56.4...v0.57.0) (2026-12-16)
+
+
+### Features
+
+* **dnssvcsv1:** add clear custom resolver cache feature ([#355](https://github.com/IBM/networking-go-sdk/issues/355)) ([30f883a](https://github.com/IBM/networking-go-sdk/commit/30f883af8e971ade33e388179f4b55e9ecb6b23c))
+
 ## [0.56.4](https://github.com/IBM/networking-go-sdk/compare/v0.56.3...v0.56.4) (2026-12-11)
 
 
