@@ -1,3 +1,17 @@
+## [0.56.4](https://github.com/IBM/networking-go-sdk/compare/v0.56.3...v0.56.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/onsi/gomega to v1.45.0 ([1454e08](https://github.com/IBM/networking-go-sdk/commit/1454e084a43a3488dcd18966d73617949e74503a))
+
+## [0.56.3](https://github.com/IBM/networking-go-sdk/compare/v0.56.2...v0.56.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/ibm/go-sdk-core/v5 to v5.25.4 ([8661a2e](https://github.com/IBM/networking-go-sdk/commit/8661a2e1a27a6bbd0836f1d39803d5a53b42b318))
+
 ## [0.56.2](https://github.com/IBM/networking-go-sdk/compare/v0.56.1...v0.56.2) (2026-10-30)
 
 
