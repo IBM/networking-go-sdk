@@ -1,6 +1,6 @@
 module github.com/IBM/networking-go-sdk
 
-go 1.26.0
+go 1.26.7
 
 require (
 	github.com/IBM/go-sdk-core/v5 v5.25.4
@@ -8,7 +8,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/joho/godotenv v1.5.1
 	github.com/onsi/ginkgo v1.16.5
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/gomega v1.47.5
 	github.com/stretchr/testify v1.12.1
 )
 
